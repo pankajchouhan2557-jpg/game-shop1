@@ -1,0 +1,422 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    font-family: "Roboto", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    font-variation-settings:
+        "wdth" 100;
+    margin: 0px;
+    padding: 0px;
+
+}
+
+
+
+.text {
+    display: flex;
+    align-items: center;
+    background-color: #212529;
+    justify-content: space-between;
+    padding: 20px;
+    font-size: large;
+
+
+}
+
+.text div {
+    display: flex;
+    margin-left: 160px;
+    margin-right: 162px;
+    color: rgb(245, 244, 244);
+}
+
+.nav {
+    display: flex;
+    justify-content: space-evenly;
+    height: 90px;
+    align-items: center;
+    background-color: #2c2f33;
+
+
+
+
+}
+
+.text div p {
+    color: blue;
+}
+
+
+
+.nav div img {
+
+    width: 110px;
+    height: 43px;
+    margin-left: 63px;
+
+
+}
+
+.nav div a {
+    text-decoration: none;
+    color: #f3f0f0;
+}
+
+
+
+.logo {
+
+    height: 28px;
+    margin: 5px;
+    text-decoration: none;
+
+    display: flex;
+    margin-right: 60px;
+
+}
+
+.body {
+    background-color: #212529;
+}
+
+.box {
+    display: flex;
+    justify-content: center;
+    padding-top: 25px;
+    gap: 25px;
+}
+
+.box1 {
+    position: relative;
+    background-size: cover;
+    width: 780px;
+    height: 440px;
+    background-image: url(mortal.jpg);
+}
+
+.box2 {
+    width: 360px;
+    height: 440px;
+}
+
+.boxa {
+
+    background-image: url(ps43.jpg);
+    background-size: 360px 207.5px;
+    width: 360px;
+    height: 207px;
+    margin-bottom: 25px;
+    position: relative;
+}
+
+.boxb {
+    background-image: url(control\ 66.jpg);
+    position: relative;
+
+    background-size: 360px 207px;
+    width: 360px;
+    height: 207px;
+}
+
+.box1 button {
+    width: 150px;
+    height: 51px;
+    font-size: large;
+    position: absolute;
+    bottom: 40px;
+    right: 15px;
+
+}
+.boxa button{
+    width:117px ;
+    height:45px ;
+    position: absolute;
+    bottom:16px ;
+    right: 22px ;
+}
+.boxb button{
+    width:117px ;
+    height:45px ;
+    position: absolute;
+    bottom:16px ;
+    right: 22px ;
+}
+.ab{
+    position: absolute;
+    width:80px ;
+    height:33px ;
+    color: #070606;
+    top: 140px;
+    right: 50px;
+background-color:#0078f2;
+font-size: large;
+font-weight: 800;
+margin-top: 4px;
+text-align: center;
+}
+.box1 h1{
+    
+    position: absolute;
+    color: #f3f0f0;
+    right: 50px;
+    top: 180px;
+    font-size: 40px;
+
+}
+.cd{
+    position:absolute ;
+    color: #f3f0f0;
+    right: 50px;
+    top: 230px;
+    
+    font-size:30px ;
+    font-weight: ;
+    
+    
+}
+.cd1{
+    position:absolute;
+    color: rgb(171, 175, 175);
+    font-size: 25px;
+right: 115px;
+top:235px ;
+text-decoration: line-through;
+}
+.boxa h2 {
+    color: rgb(198, 198, 187);
+    right: 22px;
+    position: absolute;
+    font-size: 15px;
+    top: 40px;
+}
+.boxa h3{
+    color: aliceblue;
+    position: absolute;
+    font-size:30px ;
+    top: 55px;
+    right: 22px;
+}
+.a1{
+    display: flex;
+    justify-content: center;
+    gap:1px ;
+}
+.a1 div{
+    color: aliceblue;
+    margin: 35px;
+    width: 387px;
+    height: 65px;
+}
+.aa h3{
+    text-align: center;
+    font-size: 15px;
+    margin: 0px 0px 0px 0px;
+}
+.aa p{
+    text-align: center;
+    font-size: 13px;
+    margin: 0px 0px 0px 0px;
+}
+.midbox{ background-color:#1b1d1d ;
+    padding-top: 65px;
+   
+    width: 100%;
+    height: 590px;
+}
+.text1{
+    display: flex;
+    justify-content: space-between;
+    padding-left: 176px;
+    width: 1180px;
+    height: 40px;
+  
+}
+
+.midbox div h4{ margin-top: 0px;
+    color: white;
+    font-size: 24px;
+    width: 353px;
+    height: 26px;
+}
+.midbox div p{
+    color:blue ;
+    margin-top: 0px;
+    width: 136px;
+    height: 16px;
+
+}
+.grid1{
+    display: flex;
+    justify-content: center;
+    gap:20px;
+margin-top: 10px;
+
+}
+.grid1 div img {
+    
+   width:276px ;
+   height:390px ;
+    
+margin-top: 20px;
+}
+.foot{
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    padding-top: 20px;
+}
+.ft{
+    text-align: center;
+    color: aliceblue;
+    width: 280px;
+    height: 108px;
+    
+}
+.first{
+    font-size: 10px;
+}
+.second
+{
+    font-size: 15px;
+    margin-bottom: 8px;
+}
+.third{
+
+}
+.fourth{
+    font-size: 18px;
+}
+.fourth j{
+text-decoration: line-through;
+font-size: 14px;
+
+
+}
+.middiv{
+    margin-top:40px ;
+    width: 1157px;
+    height: 2322px;
+    margin-left: 176px;
+    
+}
+.mid1{
+    display: flex;
+    justify-content: center;
+    height: 140px;
+}
+.mid1 img{
+    height: 140px;
+}
+.mids{
+    background-color: #f3f0f0;
+    width: 471px;
+}
+.midt{
+    background-color: #f3f0f0;
+    width:295px;
+}
+.nava{
+    margin-top: 30px;
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    height: 37px;
+}
+#recent{
+    color: #f3f0f0;
+    font-size: 27px;
+}
+#view{
+    color: #0078f2;
+    font-size: 12px;
+}
+.mainbox{
+    display: flex;
+    justify-content: center;
+}
+.firstbox{
+    background-color: #070606;
+    width: 371px;
+    height: 730px;
+    padding: 10px;
+}
+.firstbox div img{
+    padding: 10px;
+    width: 318px;
+    height: 471px;
+}
+ .secondbox{
+    width:800px ;
+    height: 712px;
+ }
+ .secondbox div{
+    margin-bottom: 10px;
+    width: 200px;
+ }
+ .secondbox{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+ }
+ .secondbox div{
+    color: aliceblue;
+    text-align: center;
+margin-left:2px ;
+ }
+ .secondbox div img{
+    width: 180px;
+ }
+ .line{
+    width: 100%;
+    height: .07px;
+    background-color: #f3f0f0;
+    margin-top: 40px;
+ }
+ .secondbox2{
+    width:800px ;
+    height: 712px;
+ }
+ .secondbox2 div{
+    margin-bottom: 20px;
+    width: 185px;
+ }
+ .secondbox2{
+    display: grid;
+    grid-template-columns: auto auto auto auto;
+ }
+ .secondbox2 div{
+    color: aliceblue;
+    text-align: center;
+
+ }
+ .secondbox2 div img{
+    width: 180px;
+ }
+ .mainbox2{
+    display: flex;
+    }
+ 
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+ 
+
+
+
+
+
+
+
+
+
